@@ -1,0 +1,114 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Windows 11\\source\\repos\\Lab4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2AFC9B6-B883-AE0A-77C6-0B34E93D8B48}|Lab4\\Lab4.csproj|c:\\users\\windows 11\\source\\repos\\lab4\\lab4\\calculations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2AFC9B6-B883-AE0A-77C6-0B34E93D8B48}|Lab4\\Lab4.csproj|solutionrelative:lab4\\calculations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2AFC9B6-B883-AE0A-77C6-0B34E93D8B48}|Lab4\\Lab4.csproj|c:\\users\\windows 11\\source\\repos\\lab4\\lab4\\mainwindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B2AFC9B6-B883-AE0A-77C6-0B34E93D8B48}|Lab4\\Lab4.csproj|solutionrelative:lab4\\mainwindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2AFC9B6-B883-AE0A-77C6-0B34E93D8B48}|Lab4\\Lab4.csproj|c:\\users\\windows 11\\source\\repos\\lab4\\lab4\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B2AFC9B6-B883-AE0A-77C6-0B34E93D8B48}|Lab4\\Lab4.csproj|solutionrelative:lab4\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2AFC9B6-B883-AE0A-77C6-0B34E93D8B48}|Lab4\\Lab4.csproj|c:\\users\\windows 11\\source\\repos\\lab4\\lab4\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B2AFC9B6-B883-AE0A-77C6-0B34E93D8B48}|Lab4\\Lab4.csproj|solutionrelative:lab4\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2AFC9B6-B883-AE0A-77C6-0B34E93D8B48}|Lab4\\Lab4.csproj|c:\\users\\windows 11\\source\\repos\\lab4\\lab4\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2AFC9B6-B883-AE0A-77C6-0B34E93D8B48}|Lab4\\Lab4.csproj|solutionrelative:lab4\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 244,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\source\\repos\\Lab4\\Lab4\\App.xaml",
+              "RelativeDocumentMoniker": "Lab4\\App.xaml",
+              "ToolTip": "C:\\Users\\Windows 11\\source\\repos\\Lab4\\Lab4\\App.xaml",
+              "RelativeToolTip": "Lab4\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-22T20:25:56.46Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\source\\repos\\Lab4\\Lab4\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Lab4\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Windows 11\\source\\repos\\Lab4\\Lab4\\MainWindow.xaml",
+              "RelativeToolTip": "Lab4\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-22T20:19:04.01Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Calculations.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\source\\repos\\Lab4\\Lab4\\Calculations.cs",
+              "RelativeDocumentMoniker": "Lab4\\Calculations.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\source\\repos\\Lab4\\Lab4\\Calculations.cs",
+              "RelativeToolTip": "Lab4\\Calculations.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwDcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T20:17:27.923Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\source\\repos\\Lab4\\Lab4\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Lab4\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Windows 11\\source\\repos\\Lab4\\Lab4\\App.xaml.cs",
+              "RelativeToolTip": "Lab4\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T20:18:54.489Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 156,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Windows 11\\source\\repos\\Lab4\\Lab4\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Lab4\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Windows 11\\source\\repos\\Lab4\\Lab4\\MainWindow.xaml",
+              "RelativeToolTip": "Lab4\\MainWindow.xaml",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAawEwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-22T20:23:29.46Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

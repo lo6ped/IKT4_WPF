@@ -1,0 +1,137 @@
+﻿<Window x:Class="Lab4.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Lab4 Maksimenko — Вариант 10" WindowStartupLocation="CenterScreen"
+        Width="880" Height="610" MinWidth="720" MinHeight="480"
+        FontFamily="Segoe UI" FontSize="15" Background="#F3F6FA" Foreground="#162C44">
+    <Window.Resources>
+        <Style TargetType="TabItem">
+            <Setter Property="Padding" Value="15,9"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+        </Style>
+        <Style TargetType="Button">
+            <Setter Property="Background" Value="#165E9B"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="Padding" Value="18,9"/>
+            <Setter Property="HorizontalAlignment" Value="Left"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="Surface" Background="{TemplateBinding Background}"
+                                Padding="{TemplateBinding Padding}" CornerRadius="5">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="Surface" Property="Background" Value="#104775"/>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter TargetName="Surface" Property="Background" Value="#0A3357"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <Style TargetType="TextBox">
+            <Setter Property="Padding" Value="9,7"/>
+            <Setter Property="BorderBrush" Value="#A7BBCF"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Style.Triggers>
+                <Trigger Property="IsReadOnly" Value="True">
+                    <Setter Property="Background" Value="#EDF7F3"/>
+                    <Setter Property="Foreground" Value="#115743"/>
+                    <Setter Property="FontWeight" Value="SemiBold"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+        <Style x:Key="Heading" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="21"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Margin" Value="0,0,0,9"/>
+        </Style>
+        <Style x:Key="Caption" TargetType="TextBlock">
+            <Setter Property="Margin" Value="0,19,0,6"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+        </Style>
+    </Window.Resources>
+
+    <DockPanel Margin="18">
+        <TextBlock DockPanel.Dock="Top" Text="Лабораторная работа № 4     /     Вариант 10"
+                   FontSize="17" Margin="2,0,0,15" Foreground="#365577"/>
+        <TabControl Padding="22" BorderBrush="#CBD6E2">
+            <TabItem Header="1. Матрица">
+                <DockPanel>
+                    <TextBlock DockPanel.Dock="Top" Style="{StaticResource Heading}"
+                               Text="Минимум на главной диагонали"/>
+                    <StackPanel DockPanel.Dock="Top" Orientation="Horizontal">
+                        <TextBlock Text="Размер n (1–30)" VerticalAlignment="Center"/>
+                        <TextBox x:Name="SizeBox" Width="65" Margin="12,0" Text="5"/>
+                        <Button Content="Создать и преобразовать" Click="Matrix_Click"/>
+                        <Button Content="Пример 3 × 3" Margin="10,0,0,0" Click="Example_Click"/>
+                    </StackPanel>
+                    <TextBlock DockPanel.Dock="Top" TextWrapping="Wrap" Foreground="#506980"
+                               Margin="0,14,0,10" Text="Синим выделена главная диагональ, зелёным — выбранный минимум."/>
+                    <TextBlock x:Name="MatrixInfo" DockPanel.Dock="Bottom" Margin="0,12,0,0"
+                               TextWrapping="Wrap" FontWeight="SemiBold" Foreground="#115743"/>
+                    <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto">
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Top">
+                            <StackPanel VerticalAlignment="Top" Margin="0,0,26,0">
+                                <TextBlock Text="Исходная матрица" FontWeight="SemiBold" Margin="0,0,0,8"/>
+                                <UniformGrid x:Name="BeforeGrid"/>
+                            </StackPanel>
+                            <StackPanel VerticalAlignment="Top">
+                                <TextBlock Text="После перестановки" FontWeight="SemiBold" Margin="0,0,0,8"/>
+                                <UniformGrid x:Name="AfterGrid"/>
+                            </StackPanel>
+                        </StackPanel>
+                    </ScrollViewer>
+                </DockPanel>
+            </TabItem>
+
+            <TabItem Header="2. Сбережения">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <StackPanel Width="460" HorizontalAlignment="Left">
+                        <TextBlock Style="{StaticResource Heading}" Text="Сбережения за год"/>
+                        <TextBlock Text="Каждый месяц откладываем 30 % дохода."/>
+                        <TextBlock Text="K = Q × 0,3 × 12" Margin="0,6,0,0"/>
+                        <TextBlock Style="{StaticResource Caption}" Text="Ежемесячный доход Q, руб."/>
+                        <TextBox x:Name="IncomeBox" Text="50000" TextChanged="Income_Changed"/>
+                        <Button Content="Рассчитать" Margin="0,14,0,0" Click="Savings_Click"/>
+                        <TextBlock Style="{StaticResource Caption}" Text="Накопленная сумма K, руб."/>
+                        <TextBox x:Name="SavingsBox" IsReadOnly="True"/>
+                    </StackPanel>
+                </ScrollViewer>
+            </TabItem>
+
+            <TabItem Header="3. Функция">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <StackPanel Width="460" HorizontalAlignment="Left">
+                        <TextBlock Style="{StaticResource Heading}" Text="Значение функции y"/>
+                        <TextBlock Text="y = 1 / x      при x &lt; 0"/>
+                        <TextBlock Text="y = 2x²       при x ≥ 0" Margin="0,6,0,0"/>
+                        <TextBlock Style="{StaticResource Caption}" Text="Аргумент x"/>
+                        <TextBox x:Name="XBox" Text="-2" TextChanged="X_Changed"/>
+                        <Button Content="Вычислить" Margin="0,14,0,0" Click="Function_Click"/>
+                        <TextBlock Style="{StaticResource Caption}" Text="Результат y"/>
+                        <TextBox x:Name="YBox" IsReadOnly="True"/>
+                    </StackPanel>
+                </ScrollViewer>
+            </TabItem>
+
+            <TabItem Header="4. Урожай">
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+                    <StackPanel Width="520" HorizontalAlignment="Left">
+                        <TextBlock Style="{StaticResource Heading}" Text="Урожай яблок"/>
+                        <TextBlock TextWrapping="Wrap" Text="В 1990 году собрали 20 тонн яблок. Каждые два года урожай уменьшается на 20 % от предыдущего значения."/>
+                        <TextBlock Text="В каком году урожай впервые станет меньше 2 тонн?" Margin="0,10,0,18"/>
+                        <Button Content="Найти год" Click="Harvest_Click"/>
+                        <TextBlock Style="{StaticResource Caption}" Text="Первый год с урожаем менее 2 тонн"/>
+                        <TextBox x:Name="YearBox" IsReadOnly="True"/>
+                        <TextBlock x:Name="HarvestInfo" Margin="0,13,0,0" TextWrapping="Wrap"/>
+                    </StackPanel>
+                </ScrollViewer>
+            </TabItem>
+        </TabControl>
+    </DockPanel>
+</Window>
